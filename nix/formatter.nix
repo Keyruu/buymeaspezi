@@ -7,8 +7,6 @@
 
     statix.enable = true;
     deadnix.enable = true;
-
-    prettier.enable = true;
   };
 
   settings.formatter = {

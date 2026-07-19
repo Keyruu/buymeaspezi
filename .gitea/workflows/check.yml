@@ -1,0 +1,12 @@
+name: flake check
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: nixos-x86_64-linux
+    steps:
+      - uses: actions/checkout@v4
+      - run: nix flake check -L
