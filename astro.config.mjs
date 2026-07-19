@@ -1,15 +1,16 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   site: 'https://buymeaspezi.com',
-  integrations: [tailwind()],
+  vite: {
+    plugins: [tailwindcss()],
+  },
   i18n: {
     defaultLocale: 'de',
     locales: ['de', 'en'],
     routing: {
-      prefixDefaultLocale: false,
-      redirectToDefaultLocale: true
+      prefixDefaultLocale: false
     }
   }
 });

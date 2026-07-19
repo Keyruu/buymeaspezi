@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* v4 is CSS-first: darkMode:'class' + the paypal palette from the old
+   tailwind.config.mjs live here now. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paypal-50: #f0f9ff;
+  --color-paypal-100: #e0f1fe;
+  --color-paypal-200: #b9e4fe;
+  --color-paypal-300: #7ccffd;
+  --color-paypal-400: #36b8fa;
+  --color-paypal-500: #0c9feb;
+  --color-paypal-600: #0079c1;
+  --color-paypal-700: #0164a3;
+  --color-paypal-800: #065586;
+  --color-paypal-900: #0b476f;
+  --color-paypal-950: #072d4a;
+}
