@@ -1,6 +1,7 @@
 { pkgs, ... }:
 pkgs.stdenvNoCC.mkDerivation rec {
-  name = "buymeaspezi";
+  pname = "buymeaspezi";
+  version = "1.0.0";
   src = ../.;
   nativeBuildInputs = with pkgs; [
     nodejs_24
@@ -9,7 +10,7 @@ pkgs.stdenvNoCC.mkDerivation rec {
   ];
   pnpmDeps = pkgs.fetchPnpmDeps {
     inherit src;
-    pname = name;
+    inherit pname;
     pnpm = pkgs.pnpm;
     fetcherVersion = 4;
     hash = "sha256-OwXVIst2bcYaBmyTHq2l7+wCu3NkB1MYGQxUaBNbOk8=";
