@@ -3,3 +3,6 @@ allowBuilds:
   sharp: true
 # supply chain cool-off: packages must be 7 days old before install
 minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  # Renovate security update: astro@7.1.0
+  - astro@7.1.0
