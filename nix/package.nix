@@ -13,7 +13,7 @@ pkgs.stdenvNoCC.mkDerivation rec {
     inherit pname;
     pnpm = pkgs.pnpm;
     fetcherVersion = 4;
-    hash = "sha256-gk4zS4rJBQc4gC/aZkSQZJ24jrBvdh7LNYg/tJ0rVQY=";
+    hash = "sha256-6o77Y1eBfUHn6CBUKY2R/n+TC0XhEiHGkt3oAoLls1M=";
   };
   buildPhase = ''
     pnpm build
