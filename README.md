@@ -1,6 +1,6 @@
 # Buy me a Spezi
 
-A one-page site where you can buy me a Paulaner Spezi, or several. Pick a number and the button takes you to PayPal with that amount filled in. Live at [buymeaspezi.com](https://buymeaspezi.com).
+A one-page site where you can buy me a Spezi, or several. Choose between Paulaner Spezi, Krombacher Spezi Zero and Spezi Zero, pick a number, and the button takes you to PayPal with one euro per bottle filled in. Live at [buymeaspezi.com](https://buymeaspezi.com).
 
 It is a static [Astro](https://astro.build) site styled with [Tailwind CSS](https://tailwindcss.com), in German at `/` and in English at `/en`.
 
@@ -23,10 +23,10 @@ pnpm dev
 ## Where things are
 
 - `src/i18n/ui.ts`: all texts, in both languages
-- `src/components/MainPage.astro`: the page itself, including the counter and the PayPal link
+- `src/components/MainPage.astro`: the page itself, including the bottles and crates, the counters and the PayPal link
 - `src/components/Imprint.astro`: the imprint
 
-Want to use it for yourself? Change the PayPal link in `MainPage.astro` (it appears twice), the texts, the imprint and the `site` in `astro.config.mjs`.
+Want to use it for yourself? Change the PayPal link at the top of `MainPage.astro`, the texts, the imprint and the `site` in `astro.config.mjs`.
 
 ## Updating dependencies
 
@@ -36,4 +36,4 @@ After any change to `pnpm-lock.yaml`, the `hash` in `nix/package.nix` has to cha
 
 Copyright © Lucas (Keyruu). Licensed under the [EUPL-1.2](LICENSE).
 
-This covers the code and texts. The Spezi picture and brand belong to Paulaner.
+This covers the code and texts. The brand names belong to their owners, and this project is not affiliated with them.
