@@ -1,75 +1,39 @@
-# Nuxt UI Minimal Starter
+# Buy me a Spezi
 
-Look at [Nuxt docs](https://nuxt.com/docs/getting-started/introduction) and [Nuxt UI docs](https://ui.nuxt.com) to learn more.
+A one-page site where you can buy me a Paulaner Spezi, or several. Pick a number and the button takes you to PayPal with that amount filled in. Live at [buymeaspezi.com](https://buymeaspezi.com).
 
-## Setup
+It is a static [Astro](https://astro.build) site styled with [Tailwind CSS](https://tailwindcss.com), in German at `/` and in English at `/en`.
 
-Make sure to install the dependencies:
+## Development
 
-```bash
-# npm
-npm install
+You need Node 24 and pnpm 11, or Nix: `nix develop` gives you both.
 
-# pnpm
+```sh
 pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
+pnpm dev
 ```
 
-## Development Server
+| Command        | What it does                     |
+| :------------- | :------------------------------- |
+| `pnpm dev`     | Dev server at `localhost:4321`   |
+| `pnpm build`   | Production build in `dist/`      |
+| `pnpm preview` | Serves that build locally        |
+| `nix build`    | Builds the site as a Nix package |
 
-Start the development server on `http://localhost:3000`:
+## Where things are
 
-```bash
-# npm
-npm run dev
+- `src/i18n/ui.ts`: all texts, in both languages
+- `src/components/MainPage.astro`: the page itself, including the counter and the PayPal link
+- `src/components/Imprint.astro`: the imprint
 
-# pnpm
-pnpm run dev
+Want to use it for yourself? Change the PayPal link in `MainPage.astro` (it appears twice), the texts, the imprint and the `site` in `astro.config.mjs`.
 
-# yarn
-yarn dev
+## Updating dependencies
 
-# bun
-bun run dev
-```
+After any change to `pnpm-lock.yaml`, the `hash` in `nix/package.nix` has to change too. Replace it with an empty string, run `nix build`, and copy the hash from the error message.
 
-## Production
+## License
 
-Build the application for production:
+Copyright © Lucas (Keyruu). Licensed under the [EUPL-1.2](LICENSE).
 
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm run build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm run preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+This covers the code and texts. The Spezi picture and brand belong to Paulaner.
